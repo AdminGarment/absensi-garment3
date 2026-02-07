@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Form Absensi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Form Absensi Karyawan</h2>
+
+<form id="absenForm">
+  <input type="hidden" id="token">
+
+  <input type="text" id="nik" placeholder="NIK" required>
+  <input type="text" id="nama" placeholder="Nama" required>
+
+  <select id="departemen">
+    <option>Sewing</option>
+    <option>QC</option>
+    <option>Gudang</option>
+    <option>keuangan</option>
+  </select>
+
+  <input type="text" id="line" placeholder="Line Produksi" required>
+
+  <select id="jenis">
+    <option value="MASUK">Absen Masuk</option>
+    <option value="PULANG">Absen Pulang</option>
+  </select>
+
+  <button type="submit">ABSEN</button>
+</form>
+
+<p id="status"></p>
+
+<script src="js/geo.js"></script>
+<script src="js/absensi.js"></script>
+</body>
+</html>
